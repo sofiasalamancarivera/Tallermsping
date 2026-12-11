@@ -531,6 +531,16 @@
       "rolActor": "superadmin",
       "fechaHora": "11/12/2026, 7:30:30 a. m.",
       "id": 2
+    },
+    {
+      "modulo": "Usuarios y Roles",
+      "accion": "Actualización de permisos",
+      "detalle": "Se actualizaron los permisos de los usuarios",
+      "severidad": "Media",
+      "usuario": "SuperAdmin Taller MSP",
+      "rolActor": "superadmin",
+      "fechaHora": "11/12/2026, 9:27:21 a. m.",
+      "id": 3
     }
   ]
 }
