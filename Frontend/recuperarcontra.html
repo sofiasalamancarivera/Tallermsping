@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar Contraseña | Taller MSP</title>
+  <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      TALLER MSP
+      <span>Ingeniería Automotriz</span>
+    </a>
+    <nav class="nav-links">
+      <a href="Login.html" class="btn btn-outline">Iniciar Sesión</a>
+      <a href="index.html" class="btn btn-outline">Inicio</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <h2>Recuperar Contraseña</h2>
+      <p class="subtitle">Ingresa tu correo electrónico registrado para restablecer el acceso a tu cuenta.</p>
+
+      <div id="alertaRecuperar" class="alert"></div>
+
+      <!-- Solicitar correo -->
+      <form id="formRecuperar">
+        <div class="form-group">
+          <label for="recEmail">Correo Electrónico</label>
+          <input type="email" id="recEmail" placeholder="ejemplo@correo.com" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Enviar Instrucciones</button>
+      </form>
+
+      <!--Nueva contraseña (visible al validar el correo en localStorage) -->
+      <form id="formNuevaPassword" style="display: none; margin-top: 1.2rem;">
+        <div class="form-group">
+          <label for="recNuevaPassword">Nueva Contraseña</label>
+          <input type="password" id="recNuevaPassword" placeholder="Mínimo 6 caracteres" minlength="6" required>
+        </div>
+
+        <div class="form-group">
+          <label for="recConfirmarPassword">Confirmar Contraseña</label>
+          <input type="password" id="recConfirmarPassword" placeholder="Repite tu nueva contraseña" minlength="6" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Guardar Nueva Contraseña</button>
+      </form>
+
+      <div class="auth-footer">
+        <p><a href="Login.html">Volver a Iniciar Sesión</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Taller MSP Ingeniería Automotriz. Todos los derechos reservados.
+  </footer>
+
+  <script src="js/recuperar.js"></script>
+</body>
+</html>

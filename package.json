@@ -1,0 +1,16 @@
+{
+  "name": "taller-msp-ing.aut",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "npm --prefix reactmsp run dev",
+    "api": "npm --prefix Backend\\Api start",
+    "lint": "npm --prefix reactmsp run lint",
+    "build": "npm --prefix reactmsp run build",
+    "test": "npm run lint && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

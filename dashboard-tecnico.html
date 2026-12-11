@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Técnico Especialista | Taller MSP</title>
+  <link rel="stylesheet" href="Frontend/CSS/Style.css">
+</head>
+<body data-rol="tecnico">
+
+  <header class="navbar">
+    <a href="dashboard-tecnico.html" class="brand">
+      TALLER MSP
+      <span>Área Técnica y Diagnóstico</span>
+    </a>
+    <nav class="nav-links">
+      <button id="btnLogout" class="btn btn-outline">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <section class="dashboard-header">
+    <div>
+      <h2>Bienvenido, <span id="nombreUsuarioActivo">Técnico Especialista</span></h2>
+      <p style="color: var(--gris-acero); font-size: 0.9rem;">Ejecución de órdenes de trabajo, hoja digital y avance de reparación.</p>
+    </div>
+    <span class="badge-rol">Rol: Técnico Especialista</span>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Tareas en Taller</h2>
+    <div class="grid-cards">
+      <div class="card">
+        <h3>Órdenes de Trabajo Asignadas</h3>
+        <p>Revisar vehículos asignados en Motor, Pintura, Latonería o Electricidad.</p>
+        <a href="#" class="btn btn-primary">Ver Órdenes</a>
+      </div>
+      <div class="card">
+        <h3>Hoja Digital</h3>
+        <p>Registrar hallazgos técnicos, evidencias y checklist de diagnóstico.</p>
+        <a href="#" class="btn btn-primary">Abrir Hoja Digital</a>
+      </div>
+      <div class="card">
+        <h3>Proceso de Reparación</h3>
+        <p>Actualizar el estado del vehículo para visibilidad en tiempo real.</p>
+        <a href="#" class="btn btn-primary">Actualizar Estado</a>
+      </div>
+      <div class="card">
+        <h3>Repuestos y Herramientas</h3>
+        <p>Solicitar repuestos necesarios y verificar herramientas asignadas.</p>
+        <a href="#" class="btn btn-primary">Consultar Insumos</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Taller MSP Ingeniería Automotriz - Panel Técnico.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

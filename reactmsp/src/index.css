@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #070b14;
+  color: #f1f5f9;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Ajuste para tarjetas y tablas Bootstrap dentro del tema oscuro */
+.bg-light {
+  background: transparent !important;
+}
+
+.card {
+  background-color: #111e36 !important;
+  border: 1px solid #1e325c !important;
+  color: #f1f5f9 !important;
+}
+
+.card-header.bg-white {
+  background-color: #0d172a !important;
+  border-bottom: 1px solid #1e325c !important;
+  color: #f1f5f9 !important;
+}
+
+.table {
+  color: #f1f5f9 !important;
+  --bs-table-bg: transparent;
+  --bs-table-hover-bg: rgba(37, 99, 235, 0.14);
+  --bs-table-hover-color: #ffffff;
+}
+
+.table-light th {
+  background-color: #070b14 !important;
+  border-bottom: 1px solid #1e325c !important;
+  color: #60a5fa !important;
+}
+
+.form-control,
+.form-select {
+  background-color: #070b14 !important;
+  border: 1px solid #1e325c !important;
+  color: #f1f5f9 !important;
+}
+
+.form-control::placeholder {
+  color: #f1f5f9 !important;
+  opacity: 1;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25) !important;
+}
+
+.text-muted {
+  color: #94a3b8 !important;
+}

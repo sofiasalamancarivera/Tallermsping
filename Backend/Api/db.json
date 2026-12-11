@@ -1,0 +1,536 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "SuperAdmin Taller MSP",
+      "email": "SuperAdmin@taller-msp.com",
+      "password": "$2b$10$2rN7l2xAeZFQxd/2AgpMJuRDpeuyLyEMu.FnQZ8Kv9Un7/70.EWGS",
+      "ID_Rol": 1,
+      "activo": true
+    },
+    {
+      "id": 2,
+      "username": "Alejandro Vargas Castillo",
+      "email": "alejandro.vargas@taller-msp.com",
+      "password": "$2b$10$GWDtoS44JDn8zTuSqpTvtekeTpY9T9iB7bt/riFzDurXSbI3e6cfS",
+      "ID_Rol": 2,
+      "activo": true
+    },
+    {
+      "id": 3,
+      "username": "Diana Carolina Ortiz Morales",
+      "email": "diana.ortiz@taller-msp.com",
+      "password": "$2b$10$K.uVjWu3ACOTxjsf6FOvD.uKvRN7lDFbQ9UWFiiHhN8WFqe7VJLWi",
+      "ID_Rol": 3,
+      "activo": true
+    },
+    {
+      "id": 4,
+      "username": "Jorge Enrique Salazar Pinzón",
+      "email": "jorge.salazar@taller-msp.com",
+      "password": "$2b$10$vGlW1fBMPFAXpdIiMupI5OdirA.zQi8hFY0Qe/7Fe5QvT4TOqduxq",
+      "ID_Rol": 4,
+      "activo": true
+    },
+    {
+      "id": 5,
+      "username": "Luis Alberto Rodríguez Castro",
+      "email": "luis.rodriguez@taller-msp.com",
+      "password": "$2b$10$hfcid.SJcOFO32gg0boPGO0vuRWMefs./uby5Fvt2AQ9yic4vp4zi",
+      "ID_Rol": 4,
+      "activo": true
+    },
+    {
+      "id": 6,
+      "username": "Carlos Andrés Mendoza Ruiz",
+      "email": "CarlosMendoza@gmail.com",
+      "password": "$2b$10$2K04D8LLYUb0UHnnxEoQWuX6cCRdq8wPeCNQqL9zSrgtt3fja3zae",
+      "ID_Rol": 5,
+      "activo": true
+    }
+  ],
+  "roles": [
+    {
+      "ID_Rol": 1,
+      "Nombre_Rol": "Superadmin"
+    },
+    {
+      "ID_Rol": 2,
+      "Nombre_Rol": "Admin"
+    },
+    {
+      "ID_Rol": 3,
+      "Nombre_Rol": "Recepcionista"
+    },
+    {
+      "ID_Rol": 4,
+      "Nombre_Rol": "Técnico Especialista"
+    },
+    {
+      "ID_Rol": 5,
+      "Nombre_Rol": "Cliente"
+    }
+  ],
+  "Cliente": [
+    {
+      "id": 1001,
+      "Nombre_Com": "Carlos Andrés Mendoza Ruiz",
+      "Email": "CarlosMendoza@gmail.com",
+      "Cedula": "1010456789",
+      "Telefono": "3104567890",
+      "Direccion": "Calle 45 # 18-23, Bogotá",
+      "Placa_Vehi": "KLM452"
+    },
+    {
+      "id": 1002,
+      "Nombre_Com": "María Fernanda Gómez Vargas",
+      "Email": "Maria.Vargas@gmail.com",
+      "Cedula": "1022987654",
+      "Telefono": "3209876543",
+      "Direccion": "Carrera 68 # 12-45, Bogotá",
+      "Placa_Vehi": "RFT891"
+    },
+    {
+      "id": 1003,
+      "Nombre_Com": "Andrés Felipe Torres Nieto",
+      "Email": "FelipeTorresn@gmail.com",
+      "Cedula": "1015432876",
+      "Telefono": "3128765432",
+      "Direccion": "Diagonal 22 # 44-10, Bogotá",
+      "Placa_Vehi": "JHN319"
+    }
+  ],
+  "Vehiculo": [
+    {
+      "id": "KLM452",
+      "Placa_Vehi": "KLM452",
+      "Propietario": "Carlos Andrés Mendoza Ruiz",
+      "Marca": "Mazda",
+      "Modelo": "Mazda 3 Touring",
+      "Anio": 2020,
+      "Color": "Gris Machine",
+      "Kilometraje_Act": 54200
+    },
+    {
+      "id": "RFT891",
+      "Placa_Vehi": "RFT891",
+      "Propietario": "María Fernanda Gómez Vargas",
+      "Marca": "Renault",
+      "Modelo": "Duster Intens",
+      "Anio": 2022,
+      "Color": "Blanco Glacial",
+      "Kilometraje_Act": 31800
+    },
+    {
+      "id": "JHN319",
+      "Placa_Vehi": "JHN319",
+      "Propietario": "Andrés Felipe Torres Nieto",
+      "Marca": "Chevrolet",
+      "Modelo": "Onix Turbo RS",
+      "Anio": 2023,
+      "Color": "Negro",
+      "Kilometraje_Act": 19500
+    }
+  ],
+  "Cargo_Empleado": [
+    {
+      "id": 1,
+      "ID_Especialidad": 1,
+      "Nombre_Especi": "Mecánica General y Sincronización",
+      "Nombre_Emple": "Jorge Enrique Salazar Pinzón",
+      "Descripcion": "Diagnóstico y reparación de motores, frenos, suspensión y transmisión."
+    },
+    {
+      "id": 2,
+      "ID_Especialidad": 2,
+      "Nombre_Especi": "Electricidad y Electrónica Automotriz",
+      "Nombre_Emple": "Luis Alberto Rodríguez Castro",
+      "Descripcion": "Escaneo computarizado, sistema de carga, arranque y cableado."
+    },
+    {
+      "id": 3,
+      "ID_Especialidad": 3,
+      "Nombre_Especi": "Recepcionista",
+      "Nombre_Emple": "Diana Carolina Ortiz Morales",
+      "Descripcion": "Atención al cliente, agendamiento de citas, recepción de vehículos y seguimiento de órdenes."
+    }
+  ],
+  "Empleados": [
+    {
+      "id": "1019084512",
+      "Cedula": "1019084512",
+      "Nombre_Com": "Alejandro Vargas Castillo",
+      "Telefono": "3174568923",
+      "Email": "alejandro.vargas@taller-msp.com",
+      "Direccion": "Carrera 50 # 19-42, Bogotá",
+      "Estado": "Activo",
+      "Especialidad": null
+    },
+    {
+      "id": "79854123",
+      "Cedula": "79854123",
+      "Nombre_Com": "Jorge Enrique Salazar Pinzón",
+      "Telefono": "3157894561",
+      "Email": "jorge.salazar@taller-msp.com",
+      "Direccion": "Av. Boyacá # 34-10, Bogotá",
+      "Estado": "Activo",
+      "Especialidad": 1
+    },
+    {
+      "id": "80123456",
+      "Cedula": "80123456",
+      "Nombre_Com": "Luis Alberto Rodríguez Castro",
+      "Telefono": "3112345678",
+      "Email": "luis.rodriguez@taller-msp.com",
+      "Direccion": "Calle 13 # 50-12, Bogotá",
+      "Estado": "Activo",
+      "Especialidad": 2
+    },
+    {
+      "id": "52456789",
+      "Cedula": "52456789",
+      "Nombre_Com": "Diana Carolina Ortiz Morales",
+      "Telefono": "3006543210",
+      "Email": "diana.ortiz@taller-msp.com",
+      "Direccion": "Carrera 30 # 22-18, Bogotá",
+      "Estado": "Activo",
+      "Especialidad": 3
+    }
+  ],
+  "Hoja_Digital": [
+    {
+      "id": "HD-2026-001",
+      "ID_HojaDigi": "HD-2026-001",
+      "ID_ReportAnalitico": "REP-AN-001",
+      "Area_Tec": "Mecánica",
+      "Placa_Vehi": "KLM452",
+      "Propietario": "Carlos Andrés Mendoza Ruiz",
+      "Estado_Proceso": true,
+      "Estado_Espera": false,
+      "Estado_Terminado": false
+    },
+    {
+      "id": "HD-2026-002",
+      "ID_HojaDigi": "HD-2026-002",
+      "ID_ReportAnalitico": "REP-AN-002",
+      "Area_Tec": "Eléctrica",
+      "Placa_Vehi": "RFT891",
+      "Propietario": "María Fernanda Gómez Vargas",
+      "Estado_Proceso": false,
+      "Estado_Espera": true,
+      "Estado_Terminado": false
+    },
+    {
+      "id": "HD-2026-003",
+      "ID_HojaDigi": "HD-2026-003",
+      "ID_ReportAnalitico": "REP-AN-003",
+      "Area_Tec": "Pintura",
+      "Placa_Vehi": "JHN319",
+      "Propietario": "Andrés Felipe Torres Nieto",
+      "Estado_Proceso": false,
+      "Estado_Espera": false,
+      "Estado_Terminado": true
+    }
+  ],
+  "Cotizacion": [
+    {
+      "id": "COT-2026-001",
+      "Num_Coti": "COT-2026-001",
+      "Fecha": "2026-11-25",
+      "Vigencia": "2026-12-10",
+      "Placa_Vehi": "KLM452",
+      "Propietario": "Carlos Andrés Mendoza Ruiz",
+      "Estado_Coti": "Aprobada"
+    },
+    {
+      "id": "COT-2026-002",
+      "Num_Coti": "COT-2026-002",
+      "Fecha": "2026-11-28",
+      "Vigencia": "2026-12-13",
+      "Placa_Vehi": "RFT891",
+      "Propietario": "María Fernanda Gómez Vargas",
+      "Estado_Coti": "Pendiente"
+    },
+    {
+      "id": "COT-2026-003",
+      "Num_Coti": "COT-2026-003",
+      "Fecha": "2026-11-20",
+      "Vigencia": "2026-12-05",
+      "Placa_Vehi": "JHN319",
+      "Propietario": "Andrés Felipe Torres Nieto",
+      "Estado_Coti": "Aprobada"
+    }
+  ],
+  "Orden_de_trabajo": [
+    {
+      "id": "OT-2026-001",
+      "ID_Orden": "OT-2026-001",
+      "ID_Empleado": "80123456",
+      "Fecha_Ing": "2026-11-26",
+      "Diagnostico": "Desgaste severo en pastillas de freno delanteras y cambio de aceite sintético.",
+      "Estado": "En proceso",
+      "Mano_Obra": 180000,
+      "Pago_Total": 520000
+    },
+    {
+      "id": "OT-2026-002",
+      "ID_Orden": "OT-2026-002",
+      "ID_Empleado": "52456789",
+      "Fecha_Ing": "2026-11-29",
+      "Diagnostico": "Falla en sensor de oxígeno y revisión de alternador.",
+      "Estado": "En espera de repuestos",
+      "Mano_Obra": 150000,
+      "Pago_Total": 400000
+    },
+    {
+      "id": "OT-2026-003",
+      "ID_Orden": "OT-2026-003",
+      "ID_Empleado": "79854123",
+      "Fecha_Ing": "2026-11-21",
+      "Diagnostico": "Reparación de motor y caja, cambio de bujias",
+      "Estado": "Terminado",
+      "Mano_Obra": 320000,
+      "Pago_Total": 490000
+    }
+  ],
+  "Orden_PAGO": [
+    {
+      "id": "FAC-2026-001",
+      "ID_Factura": "FAC-2026-001",
+      "ID_Orden": "OT-2026-001",
+      "Placa_Vehi": "KLM452",
+      "Propietario": "Carlos Andrés Mendoza Ruiz",
+      "Fecha_Emision": "2026-12-01",
+      "Metodo_Pago": "Transferencia Bancaria",
+      "Mano_de_obra": 180000,
+      "Subtotal": 436975,
+      "IVA": 83025,
+      "Total_Pago": 520000
+    },
+    {
+      "id": "FAC-2026-002",
+      "ID_Factura": "FAC-2026-002",
+      "ID_Orden": "OT-2026-003",
+      "Placa_Vehi": "JHN319",
+      "Propietario": "Andrés Felipe Torres Nieto",
+      "Fecha_Emision": "2026-11-24",
+      "Metodo_Pago": "Tarjeta Débito",
+      "Mano_de_obra": 320000,
+      "Subtotal": 411765,
+      "IVA": 78235,
+      "Total_Pago": 490000
+    }
+  ],
+  "Proveedor": [
+    {
+      "id": 1,
+      "ID_Proveedor": 1,
+      "ID_Persona": 106,
+      "Numero_Nit": "900456123-4",
+      "Nom_Empresa": "Autopartes y Frenos Bogotá S.A.S.",
+      "Telefono": "3145678901",
+      "Direccion": "Calle 63 # 24-50, Bogotá"
+    }
+  ],
+  "Inventario_Repuestos": [
+    {
+      "id": "REP-001",
+      "ID_Repuesto": "REP-001",
+      "Nombre": "Juego Pastillas de Freno Delanteras Cerámica",
+      "Categoria": "Frenos",
+      "Unidad_Medida": "Juego",
+      "Stock_Actu": 14,
+      "Stock_Min": 5,
+      "Stock_Max": 30,
+      "Precio_Uni": 145000,
+      "Precio_Venta": 195000,
+      "Fecha_Registro": "2026-10-15"
+    },
+    {
+      "id": "REP-002",
+      "ID_Repuesto": "REP-002",
+      "Nombre": "Aceite Sintético 5W-30 Galón",
+      "Categoria": "Lubricantes",
+      "Unidad_Medida": "Galón",
+      "Stock_Actu": 22,
+      "Stock_Min": 8,
+      "Stock_Max": 40,
+      "Precio_Uni": 110000,
+      "Precio_Venta": 145000,
+      "Fecha_Registro": "2026-10-18"
+    },
+    {
+      "id": "REP-003",
+      "ID_Repuesto": "REP-003",
+      "Nombre": "Sensor de Oxígeno Universal 4 Cables",
+      "Categoria": "Electricidad",
+      "Unidad_Medida": "Unidad",
+      "Stock_Actu": 4,
+      "Stock_Min": 3,
+      "Stock_Max": 15,
+      "Precio_Uni": 185000,
+      "Precio_Venta": 250000,
+      "Fecha_Registro": "2026-11-02"
+    },
+    {
+      "id": "REP-004",
+      "ID_Repuesto": "REP-004",
+      "Nombre": "Pintura Poliuretano Automotriz 1/4 Galón",
+      "Categoria": "Pintura",
+      "Unidad_Medida": "Cuarto",
+      "Stock_Actu": 10,
+      "Stock_Min": 4,
+      "Stock_Max": 20,
+      "Precio_Uni": 120000,
+      "Precio_Venta": 170000,
+      "Fecha_Registro": "2026-11-05"
+    },
+    {
+      "ID_Repuesto": "12345",
+      "Nombre": "sofia",
+      "Stock_Actu": 10,
+      "Stock_Min": 2,
+      "Precio_Uni": 6000,
+      "id": "12345"
+    }
+  ],
+  "Inventario_Herramientas": [
+    {
+      "id": "HER-001",
+      "ID_Herramienta": "HER-001",
+      "Nombre": "Escáner Automotriz Multimarcas OBD2",
+      "Categoria": "Diagnóstico Electrónico",
+      "Ubicacion_Taller": "Estación Eléctrica 1",
+      "ID_Empleado": "52456789",
+      "Estado_Uso": "En uso",
+      "Estado_Entrega": "Entregado",
+      "Disponibilidad": "Ocupada"
+    },
+    {
+      "id": "HER-002",
+      "ID_Herramienta": "HER-002",
+      "Nombre": "Torquímetro de Trueno 1/2 Pulgada",
+      "Categoria": "Mecánica de Precisión",
+      "Ubicacion_Taller": "Cuarto de Herramientas - Estante B",
+      "ID_Empleado": "80123456",
+      "Estado_Uso": "Óptimo",
+      "Estado_Entrega": "Devuelto",
+      "Disponibilidad": "Disponible"
+    },
+    {
+      "id": "HER-003",
+      "ID_Herramienta": "HER-003",
+      "Nombre": "Pistola de Gravedad HVLP para Pintura",
+      "Categoria": "Latonería y Pintura",
+      "Ubicacion_Taller": "Cabina de Pintura",
+      "ID_Empleado": "79854123",
+      "Estado_Uso": "Óptimo",
+      "Estado_Entrega": "Entregado",
+      "Disponibilidad": "Ocupada"
+    }
+  ],
+  "Relaciones_NM": {
+    "Cotizacion_Genera_OrdenTrabajo": [
+      {
+        "Num_Coti": "COT-2026-001",
+        "ID_Orden": "OT-2026-001"
+      },
+      {
+        "Num_Coti": "COT-2026-002",
+        "ID_Orden": "OT-2026-002"
+      },
+      {
+        "Num_Coti": "COT-2026-003",
+        "ID_Orden": "OT-2026-003"
+      }
+    ],
+    "OrdenTrabajo_Utiliza_Repuestos": [
+      {
+        "ID_Orden": "OT-2026-001",
+        "ID_Repuesto": "REP-001",
+        "Cantidad": 1
+      },
+      {
+        "ID_Orden": "OT-2026-001",
+        "ID_Repuesto": "REP-002",
+        "Cantidad": 1
+      },
+      {
+        "ID_Orden": "OT-2026-002",
+        "ID_Repuesto": "REP-003",
+        "Cantidad": 1
+      },
+      {
+        "ID_Orden": "OT-2026-003",
+        "ID_Repuesto": "REP-004",
+        "Cantidad": 1
+      }
+    ],
+    "Proveedor_Surte_Repuestos": [
+      {
+        "ID_Proveedor": 1,
+        "ID_Repuesto": "REP-001"
+      },
+      {
+        "ID_Proveedor": 1,
+        "ID_Repuesto": "REP-002"
+      },
+      {
+        "ID_Proveedor": 1,
+        "ID_Repuesto": "REP-003"
+      },
+      {
+        "ID_Proveedor": 1,
+        "ID_Repuesto": "REP-004"
+      }
+    ]
+  },
+  "citas": [
+    {
+      "clienteId": 1001,
+      "vehiculoId": "KLM452",
+      "fecha": "2026-12-12",
+      "hora": "08:30",
+      "servicio": "Electricidad y Electrónica",
+      "observaciones": "Sin observaciones ",
+      "estado": "Programada",
+      "clienteNombre": "Carlos Andrés Mendoza Ruiz",
+      "placa": "KLM452",
+      "id": 1
+    },
+    {
+      "clienteId": 1002,
+      "vehiculoId": "RFT891",
+      "fecha": "2026-12-12",
+      "hora": "08:30",
+      "servicio": "Mantenimiento Preventivo",
+      "observaciones": "ninguna ",
+      "estado": "Cancelada",
+      "clienteNombre": "María Fernanda Gómez Vargas",
+      "placa": "RFT891",
+      "id": 2
+    }
+  ],
+  "auditoria": [
+    {
+      "modulo": "Usuarios y Roles",
+      "accion": "Actualización de permisos",
+      "detalle": "Se actualizaron los permisos",
+      "severidad": "Media",
+      "usuario": "SuperAdmin Taller MSP",
+      "rolActor": "superadmin",
+      "fechaHora": "10/12/2026, 6:13:29 p. m.",
+      "id": 1
+    },
+    {
+      "modulo": "Órdenes de Trabajo",
+      "accion": "Actualización de permisos",
+      "detalle": "cambios",
+      "severidad": "Media",
+      "usuario": "SuperAdmin Taller MSP",
+      "rolActor": "superadmin",
+      "fechaHora": "11/12/2026, 7:30:30 a. m.",
+      "id": 2
+    }
+  ]
+}

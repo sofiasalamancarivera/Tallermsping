@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro | Taller MSP</title>
+  <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      TALLER MSP
+      <span>Ingeniería Automotriz</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="btn btn-outline">Volver al Inicio</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <h2>Crear Cuenta</h2>
+      <p class="subtitle">Regístrate en el sistema de Taller MSP.</p>
+
+      <div id="alertaRegistro" class="alert"></div>
+
+      <form id="formRegistro">
+        <div class="form-group">
+          <label for="regNombre">Nombre Completo</label>
+          <input type="text" id="regNombre" placeholder="Ej. Carlos Pérez" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Correo Electrónico</label>
+          <input type="email" id="regEmail" placeholder="carlos@correo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Contraseña</label>
+          <input type="password" id="regPassword" placeholder="Mínimo 6 caracteres" minlength="6" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Registrarme</button>
+      </form>
+
+      <div class="auth-footer">
+        <p>¿Ya tienes una cuenta? <a href="Login.html">Inicia sesión</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Taller MSP Ingeniería Automotriz.
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+.msp-navbar {
+  align-items: center;
+  background: rgba(7, 11, 20, 0.95);
+  border-bottom: 1px solid var(--msp-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0.9rem 1.75rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.msp-brand {
+  align-items: center;
+  color: var(--msp-text);
+  display: flex;
+  gap: 0.7rem;
+  text-decoration: none;
+}
+
+.msp-brand i {
+  color: var(--msp-blue);
+  font-size: 1.65rem;
+}
+
+.msp-brand-title {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.msp-brand-sub {
+  color: var(--msp-blue-soft);
+  display: block;
+  font-size: 0.75rem;
+}
+
+.msp-nav-links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.msp-nav-user {
+  color: var(--msp-text);
+  font-size: 0.88rem;
+}
+
+.msp-badge-rol {
+  background: rgba(37, 99, 235, 0.25);
+  border: 1px solid var(--msp-blue);
+  border-radius: 999px;
+  color: var(--msp-blue-soft);
+  font-size: 0.75rem;
+  margin-left: 0.35rem;
+  padding: 0.15rem 0.6rem;
+  text-transform: uppercase;
+}

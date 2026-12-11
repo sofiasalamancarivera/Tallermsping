@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Superadmin | Taller MSP</title>
+  <link rel="stylesheet" href="Frontend/CSS/Style.css">
+</head>
+<body data-rol="superadmin">
+
+  <header class="navbar">
+    <a href="dashboard-superadmin.html" class="brand">
+      TALLER MSP
+      <span>Control Global del Sistema</span>
+    </a>
+    <nav class="nav-links">
+      <button id="btnLogout" class="btn btn-outline">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <section class="dashboard-header">
+    <div>
+      <h2>Control Maestro, <span id="nombreUsuarioActivo">Superadmin</span></h2>
+      <p style="color: var(--gris-acero); font-size: 0.9rem;">Administración de roles, cuentas de acceso, auditoría y supervisión integral.</p>
+    </div>
+    <span class="badge-rol">Rol: Superadmin</span>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Administración Global y Seguridad</h2>
+    <div class="grid-cards">
+      <div class="card">
+        <h3>Gestión de Usuarios y Roles</h3>
+        <p>Crear, editar o desactivar cuentas de Administrador, Recepcionista, Técnico y Cliente.</p>
+        <a href="#" class="btn btn-primary">Administrar Usuarios</a>
+      </div>
+      <div class="card">
+        <h3>Auditoría y Trazabilidad</h3>
+        <p>Revisar historial de cambios, eliminaciones y movimientos críticos del sistema.</p>
+        <a href="#" class="btn btn-primary">Ver Auditoría</a>
+      </div>
+      <div class="card">
+        <h3>Supervisión Operativa</h3>
+        <p>Acceso directo a órdenes de trabajo, cotizaciones, inventarios y facturación.</p>
+        <a href="dashboard-admin.html" class="btn btn-primary">Ir a Panel Admin</a>
+      </div>
+      <div class="card">
+        <h3>Configuración del Sistema</h3>
+        <p>Ajustar cargos, especialidades técnicas y parámetros generales de Taller MSP.</p>
+        <a href="#" class="btn btn-primary">Configurar</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Taller MSP Ingeniería Automotriz - Panel Superadmin.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

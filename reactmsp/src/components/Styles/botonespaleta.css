@@ -1,0 +1,55 @@
+:root {
+  --msp-bg-dark: #070b14;
+  --msp-bg-navy: #0d172a;
+  --msp-panel: #111e36;
+  --msp-border: #1e325c;
+  --msp-blue: #2563eb;
+  --msp-blue-hover: #1d4ed8;
+  --msp-blue-soft: #60a5fa;
+  --msp-text: #f1f5f9;
+  --gris-acero: #94a3b8;
+  --msp-ok: #10b981;
+  --msp-danger: #ef4444;
+}
+
+body {
+  background: linear-gradient(160deg, var(--msp-bg-dark) 0%, var(--msp-bg-navy) 100%);
+  color: var(--msp-text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.msp-btn-primary {
+  background: var(--msp-blue);
+  border: 1px solid var(--msp-blue);
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.msp-btn-primary:hover {
+  background: var(--msp-blue-hover);
+  color: #fff;
+}
+
+.msp-btn-outline {
+  background: transparent;
+  border: 1px solid var(--msp-blue-soft);
+  border-radius: 8px;
+  color: var(--msp-blue-soft);
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.5rem 0.95rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.msp-btn-outline:hover {
+  background: rgba(37, 99, 235, 0.18);
+  color: #fff;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Recepcionista | Taller MSP</title>
+  <link rel="stylesheet" href="Frontend/CSS/Style.css">
+</head>
+<body data-rol="recepcionista">
+
+  <header class="navbar">
+    <a href="dashboard-recepcionista.html" class="brand">
+      TALLER MSP
+      <span>Recepción y Atención</span>
+    </a>
+    <nav class="nav-links">
+      <button id="btnLogout" class="btn btn-outline">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <section class="dashboard-header">
+    <div>
+      <h2>Hola, <span id="nombreUsuarioActivo">Recepcionista</span></h2>
+      <p style="color: var(--gris-acero); font-size: 0.9rem;">Gestión de citas, ingreso de vehículos, clientes y cotizaciones iniciales.</p>
+    </div>
+    <span class="badge-rol">Rol: Recepcionista</span>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Operación de Recepción</h2>
+    <div class="grid-cards">
+      <div class="card">
+        <h3>Agendamiento de Citas</h3>
+        <p>Programar, reprogramar y confirmar citas de ingreso de clientes.</p>
+        <a href="#" class="btn btn-primary">Gestionar Citas</a>
+      </div>
+      <div class="card">
+        <h3>Registro de Cliente</h3>
+        <p>Dar de alta nuevos clientes y actualizar datos de contacto.</p>
+        <a href="#" class="btn btn-primary">Registrar Cliente</a>
+      </div>
+      <div class="card">
+        <h3>Registro de Vehículo</h3>
+        <p>Asociar placa, marca, modelo, kilometraje y ficha técnica al cliente.</p>
+        <a href="#" class="btn btn-primary">Registrar Vehículo</a>
+      </div>
+      <div class="card">
+        <h3>Cotizaciones</h3>
+        <p>Elaborar cotizaciones preliminares según diagnóstico y servicios solicitados.</p>
+        <a href="#" class="btn btn-primary">Nueva Cotización</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Taller MSP Ingeniería Automotriz - Módulo de Recepción.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+.msp-modulo {
+  padding: 1.5rem;
+}
+
+.msp-modulo-header {
+  border-bottom: 1px solid var(--msp-border);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+}
+
+.msp-modulo-header h3 {
+  color: #fff;
+  font-weight: 700;
+  margin: 0;
+}
+
+.msp-modulo-header p {
+  color: var(--gris-acero);
+  font-size: 0.88rem;
+  margin: 0.25rem 0 0;
+}
+
+.msp-modulo-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 360px 1fr;
+}
+
+@media (max-width: 960px) {
+  .msp-modulo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.msp-panel {
+  background: var(--msp-panel);
+  border: 1px solid var(--msp-border);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.msp-panel h4 {
+  color: #fff;
+  font-size: 1.05rem;
+  margin: 0 0 1rem;
+}
+
+.msp-panel-bar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.msp-field {
+  margin-bottom: 0.85rem;
+}
+
+.msp-field label {
+  color: var(--msp-blue-soft);
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.msp-field input,
+.msp-field select,
+.msp-field textarea,
+.msp-select-sm {
+  background: var(--msp-bg-dark);
+  border: 1px solid var(--msp-border);
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.5rem 0.7rem;
+  width: 100%;
+}
+
+.msp-select-sm {
+  width: auto;
+}
+
+.msp-field input:focus,
+.msp-field select:focus,
+.msp-field textarea:focus {
+  border-color: var(--msp-blue);
+  outline: none;
+}
+
+.msp-row-2 {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+.msp-total-box {
+  background: rgba(37, 99, 235, 0.14);
+  border: 1px solid var(--msp-blue);
+  border-radius: 8px;
+  margin-bottom: 0.9rem;
+  padding: 0.65rem 0.85rem;
+}
+
+.msp-alert-ok {
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid var(--msp-ok);
+  border-radius: 8px;
+  color: #a7f3d0;
+  margin-bottom: 1rem;
+  padding: 0.65rem 1rem;
+}
+
+.msp-table-wrap {
+  overflow-x: auto;
+}
+
+.msp-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.msp-table th {
+  background: var(--msp-bg-dark);
+  border-bottom: 1px solid var(--msp-border);
+  color: var(--msp-blue-soft);
+  font-size: 0.8rem;
+  padding: 0.65rem;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.msp-table td {
+  border-bottom: 1px solid var(--msp-border);
+  font-size: 0.88rem;
+  padding: 0.65rem;
+  vertical-align: middle;
+}
+
+.msp-placa {
+  background: var(--msp-blue);
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+}
+
+.msp-pill {
+  background: rgba(96, 165, 250, 0.18);
+  border: 1px solid var(--msp-blue-soft);
+  border-radius: 999px;
+  color: var(--msp-blue-soft);
+  font-size: 0.76rem;
+  padding: 0.18rem 0.55rem;
+}
+
+.msp-pill-aprobada {
+  border-color: var(--msp-ok);
+  color: #6ee7b7;
+}
+
+.msp-pill-rechazada {
+  border-color: var(--msp-danger);
+  color: #fca5a5;
+}
+
+.msp-sub {
+  color: var(--gris-acero);
+  font-size: 0.8rem;
+}
+
+.msp-empty {
+  color: var(--gris-acero);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.msp-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.msp-btn-sm {
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.78rem;
+  padding: 0.3rem 0.6rem;
+}
+
+.msp-btn-ok {
+  background: var(--msp-ok);
+}
+
+.msp-btn-danger {
+  background: var(--msp-danger);
+}
+
+.msp-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.msp-item-card {
+  background: var(--msp-bg-dark);
+  border: 1px solid var(--msp-border);
+  border-radius: 10px;
+  padding: 0.95rem;
+}
+
+.msp-item-top {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}

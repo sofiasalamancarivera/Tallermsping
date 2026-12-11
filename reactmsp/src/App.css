@@ -1,0 +1,194 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-content {
+  flex: 1;
+}
+
+/* Header y marca (compatibles con Home y los 5 Dashboards) */
+.navbar {
+  align-items: center;
+  background: rgba(7, 11, 20, 0.96);
+  border-bottom: 1px solid #1e325c;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.brand {
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-decoration: none;
+}
+
+.brand span {
+  color: #60a5fa;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.nav-links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Hero de la página principal */
+.hero {
+  background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.24), transparent 55%),
+    linear-gradient(180deg, #070b14 0%, #0d172a 100%);
+  border-bottom: 1px solid #1e325c;
+  padding: 4.5rem 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+  font-weight: 800;
+  margin: 0 auto 1rem;
+  max-width: 780px;
+}
+
+.hero p {
+  color: #94a3b8;
+  font-size: 1.05rem;
+  margin: 0 auto 2rem;
+  max-width: 680px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* Cabecera de Dashboards */
+.dashboard-header {
+  align-items: center;
+  background: rgba(13, 23, 42, 0.85);
+  border-bottom: 1px solid #1e325c;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+}
+
+.dashboard-header h2 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+}
+
+.badge-rol {
+  background: rgba(37, 99, 235, 0.22);
+  border: 1px solid #2563eb;
+  border-radius: 999px;
+  color: #60a5fa;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.35rem 0.95rem;
+}
+
+/* Contenedor y tarjetas de módulos */
+.container {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 2rem 1.5rem;
+}
+
+.section-title {
+  border-left: 4px solid #2563eb;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  padding-left: 0.75rem;
+}
+
+.grid-cards {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.grid-cards .card {
+  background: #111e36;
+  border: 1px solid #1e325c;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.grid-cards .card:hover {
+  border-color: #2563eb;
+  transform: translateY(-3px);
+}
+
+.grid-cards .card h3 {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.grid-cards .card p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Botones unificados */
+.btn-primary {
+  background-color: #2563eb !important;
+  border-color: #2563eb !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #60a5fa;
+  border-radius: 8px;
+  color: #60a5fa;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: rgba(37, 99, 235, 0.2);
+  color: #ffffff;
+}
+
+footer {
+  background: #070b14;
+  border-top: 1px solid #1e325c;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-top: auto;
+  padding: 1.25rem 2rem;
+  text-align: center;
+}
